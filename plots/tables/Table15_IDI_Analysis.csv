@@ -1,0 +1,5 @@
+Comparison,IDI,IS (ABCD),IS (Reference),Relative IDI,Interpretation
+ABCD vs WC alone,0.0673,0.1986,0.1313,51.3%,Improved
+ABCD vs BMI alone,0.0260,0.1986,0.1726,15.1%,Improved
+ABCD vs FLI,-0.0340,0.1979,0.2318,-14.7%,No improvement
+ABCD vs HSI,0.1036,0.1982,0.0946,109.4%,Improved

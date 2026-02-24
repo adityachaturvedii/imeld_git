@@ -1,0 +1,4 @@
+Clinical Scenario,Recommended Threshold,Rationale,Sensitivity,Specificity,Action
+Population Screening,0.2,Maximize sensitivity for early detection,85.9%,53.8%,Lifestyle counseling referral
+Primary Care Triage,0.3,Balance sensitivity/specificity,69.7%,71.8%,Further investigation (ultrasound)
+Specialist Referral,0.5,High specificity to avoid unnecessary referrals,36.3%,90.7%,Hepatology consultation

@@ -1,0 +1,36 @@
+Characteristic,Development (Rajasthan),Validation (Delhi),p-value
+"Sample size, n",3130,3326,—
+Setting,Rural (3 tehsils),Urban (tertiary care),—
+Study period,Feb–Jul 2023,2019–2023,—
+Demographics,,,
+"Age (years), mean ± SD",43.0 ± 15.5,43.7 ± 14.0,0.047
+"Male, n (%)",1958 (62.6%),1689 (50.8%),<0.001
+Anthropometrics,,,
+"BMI (kg/m²), mean ± SD",22.8 ± 4.3,26.7 ± 5.0,<0.001
+"Waist circumference (cm), mean ± SD",84.6 ± 12.7,87.2 ± 12.6,<0.001
+"Elevated WC, n (%)",1508 (48.2%),2007 (60.3%),<0.001
+Metabolic Risk Factors,,,
+"Diabetes mellitus, n (%)",697 (22.3%),664 (20.0%),0.023
+Laboratory Parameters,,,
+"AST (U/L), median [IQR]",30.0 [24.0–36.0],32.7 [27.4–38.7],<0.001
+"ALT (U/L), median [IQR]",23.0 [16.0–32.0],26.4 [19.0–39.0],<0.001
+"GGT (U/L), median [IQR]",19.0 [14.0–27.0],27.8 [22.5–45.8],<0.001
+"Platelets (×10³/µL), mean ± SD",224.7 ± 74.7,196.3 ± 57.0,<0.001
+FibroScan Outcomes,,,
+"CAP (dB/m), mean ± SD",224.7 ± 55.4,253.5 ± 51.5,<0.001
+"FLD (CAP ≥248), n (%)",922 (29.5%),1827 (54.9%),<0.001
+"Steatosis grade, n (%)",,,
+  S0 (CAP <248),2208 (70.5%),1499 (45.1%),
+  S1 (248–267),291 (9.3%),226 (6.8%),
+  S2 (268–279),143 (4.6%),122 (3.7%),
+  S3 (≥280),488 (15.6%),1479 (44.5%),
+"LSM (kPa), median [IQR]",4.2 [3.6–5.2],5.0 [4.1–6.4],<0.001
+"Fibrosis (LSM ≥8 kPa), n (%)",95 (3.0%),265 (8.0%),<0.001
+ABCD Score Performance,,,
+AUC (95% CI),0.778 (0.761–0.796),0.767 (0.751–0.783),—
+Sensitivity (at 0.30),69.7%,86.5%,—
+Specificity (at 0.30),71.8%,49.5%,—
+PPV (at 0.30),50.8%,67.6%,—
+NPV (at 0.30),85.0%,75.0%,—
+Calibration slope,1.00 (reference),1.08,—
+Brier score,0.168,0.198,—

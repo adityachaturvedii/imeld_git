@@ -1,0 +1,34 @@
+Item,Section,Description,Adherence
+1,Title,Identify study as development/validation,Yes
+2,Abstract,Structured summary,Yes
+3a,Introduction,Explain medical context,Yes
+3b,Introduction,Specify objectives,Yes
+4a,Methods,Describe source of data,Yes
+4b,Methods,Specify key study dates,Yes
+5a,Methods,Specify key elements of study setting,Yes
+5b,Methods,Describe eligibility criteria,Yes
+6a,Methods,Clearly define outcome,Yes
+6b,Methods,Report actions for blinding outcome,Yes
+7a,Methods,Define all predictors,Yes
+7b,Methods,Report handling of predictors,Yes
+8,Methods,Sample size justification,Yes (EPV >10)
+9,Methods,Handling of missing data,Yes (complete case)
+10a,Methods,Describe statistical methods,Yes
+10b,Methods,Describe model building,Yes
+10c,Methods,Describe model specification,Yes
+10d,Methods,Specify all performance measures,Yes
+10e,Methods,Describe validation methods,Yes (5-fold CV + external)
+11,Methods,Provide risk groups if used,Yes
+12,Results,Report model development method,Yes
+13a,Results,Describe participant flow,Yes
+13b,Results,Describe participant characteristics,Yes (Table 1)
+14a,Results,Report number of events,Yes
+14b,Results,Report unadjusted associations,Yes
+15a,Results,Present full model,Yes (coefficients)
+15b,Results,Explain predictor use,Yes
+16,Results,Report performance measures,"Yes (AUC, calibration)"
+17,Discussion,Discuss limitations,Yes
+18,Discussion,Discuss interpretation,Yes
+19a,Discussion,Discuss clinical implications,Yes
+19b,Other,Supplementary materials,Yes
+20,Other,Funding statement,Yes

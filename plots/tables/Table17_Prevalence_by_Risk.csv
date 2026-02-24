@@ -1,0 +1,6 @@
+Risk_Category,N,FLD Cases,Observed Prevalence
+Very Low (<20%),1317,130,9.9%
+Low (20-40%),973,301,30.9%
+Moderate (40-60%),523,276,52.8%
+High (60-80%),243,162,66.7%
+Very High (>80%),74,53,71.6%

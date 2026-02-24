@@ -1,0 +1,9 @@
+Diabetes,Risk Category,N,FLD+,FLD (%),OR,95% CI
+DM−,Low WC + Low BMI,1002,116,11.6,1.00,0.76–1.31
+DM−,High WC + Low BMI,430,83,19.3,1.83,1.34–2.49
+DM−,Low WC + High BMI,301,95,31.6,3.52,2.58–4.81
+DM−,High WC + High BMI,700,369,52.7,8.51,6.67–10.87
+DM+,Low WC + Low BMI,214,29,13.6,1.20,0.77–1.85
+DM+,High WC + Low BMI,102,23,22.5,2.22,1.34–3.68
+DM+,Low WC + High BMI,105,42,40.0,5.09,3.29–7.87
+DM+,High WC + High BMI,276,165,59.8,11.35,8.34–15.46

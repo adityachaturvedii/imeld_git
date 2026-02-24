@@ -1,0 +1,6 @@
+Score,Population,N,AUC,Variables,Validation
+ABCD (This Study),South Asian (India),3130,0.778,"Age, BMI, WC, DM","External (Delhi n=3,326)"
+FLI (Bedogni 2006),Italian,496,0.84,"BMI, WC, TG, GGT",Internal only
+HSI (Lee 2010),Korean,10724,0.81,"AST/ALT, BMI, DM, Gender",Internal only
+LAP (Bedogni 2010),Brazilian,1060,0.79,"WC, TG",Internal only
+ZJU Index (Wang 2015),Chinese,7841,0.82,"BMI, FPG, TG, AST/ALT",Internal only

@@ -1,0 +1,5 @@
+Comparison,NRI Total,NRI Events (FLD+),NRI Non-events (FLD-),Interpretation
+ABCD vs WC alone,0.081,0.021,0.060,Improved
+ABCD vs BMI alone,0.006,0.017,-0.012,Improved
+ABCD vs FLI,-0.003,0.049,-0.052,No improvement
+ABCD vs HSI,0.041,0.074,-0.033,Improved

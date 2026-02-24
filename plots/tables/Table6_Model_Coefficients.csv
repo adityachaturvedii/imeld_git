@@ -1,0 +1,6 @@
+Variable,Coefficient,Std. Coefficient,OR,95% CI
+Intercept,-1.0779,—,—,—
+WaistCircumference,0.3460,4.3988,1.413,1.162–1.719
+bmi,0.7702,3.3494,2.160,1.776–2.628
+Age,0.2905,4.4914,1.337,1.099–1.627
+Diabetes,0.0703,0.0292,1.073,0.882–1.305

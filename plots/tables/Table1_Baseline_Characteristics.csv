@@ -1,0 +1,18 @@
+Variable,"Development (n=3,130)","Delhi (n=3,325)",p-value
+,,,
+Demographics,,,
+  Age (years),43.0 ± 15.5,43.5 ± 14.2,0.018
+"  Male, n (%)",1958 (62.6%),1689 (50.8%),
+"  Female, n (%)",1172 (37.4%),1636 (49.2%),
+,,,
+Anthropometry,,,
+  BMI (kg/m²),22.8 ± 4.3,26.7 ± 4.9,<0.001
+  Waist circumference (cm),84.6 ± 12.7,86.9 ± 13.0,<0.001
+,,,
+Risk Factors,,,
+"  Elevated WC, n (%)",1508 (48.2%),1945 (58.5%),
+"  Elevated BMI (≥23), n (%)",1382 (44.2%),2633 (79.2%),
+"  Diabetes, n (%)",697 (22.3%),688 (20.7%),
+,,,
+Outcome,,,
+"  FLD (CAP ≥248), n (%)",922 (29.5%),1827 (54.9%),
